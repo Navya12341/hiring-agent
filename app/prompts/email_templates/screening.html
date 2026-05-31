@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Screening Call Invitation</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; margin: 0; padding: 20px; }
+    .card { max-width: 560px; margin: 0 auto; background: #fff; border-radius: 8px;
+            padding: 40px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h2 { color: #2563eb; }
+    p { color: #444; line-height: 1.7; }
+    .badge { display: inline-block; background: #dbeafe; color: #1d4ed8;
+             border-radius: 4px; padding: 4px 10px; font-size: 13px; margin-bottom: 12px; }
+    .footer { margin-top: 32px; font-size: 12px; color: #999; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Next Step: Screening Call</span>
+    <h2>We'd Love to Learn More About You</h2>
+    <p>Dear {{ candidate_name }},</p>
+    <p>
+      Thank you for applying to <strong>{{ company_name }}</strong>! We've reviewed your
+      application and are impressed by your background.
+    </p>
+    <p>
+      We would like to invite you to a <strong>30-minute screening call</strong> with a
+      member of our recruiting team to learn more about your experience and share details
+      about the role.
+    </p>
+    <p>
+      Please reply to this email with your availability over the next few business days
+      and we will confirm a time that works for both of us.
+    </p>
+    <p>
+      We look forward to speaking with you!
+    </p>
+    <p>Best regards,<br /><strong>{{ company_name }} Recruiting Team</strong><br />
+       <a href="mailto:{{ sender_email }}">{{ sender_email }}</a></p>
+    <div class="footer">
+      This is an automated message. Please reply directly to schedule your call.
+    </div>
+  </div>
+</body>
+</html>
